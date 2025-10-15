@@ -1,0 +1,31 @@
+{
+  "name": "coding-standards-test",
+  "version": "1.0.0",
+  "description": "Test project to validate coding standards enforcement for props validation, inline styles, and conditional rendering.",
+  "main": "src/index.tsx",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "lint": "eslint 'src/**/*.{js,ts,tsx}'",
+    "test": "jest"
+  },
+  "dependencies": {
+    "prop-types": "^15.8.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.2",
+    "@types/node": "^20.2.5",
+    "@types/react": "^18.2.7",
+    "@types/react-dom": "^18.2.4",
+    "typescript": "^5.0.4",
+    "eslint": "^8.39.0",
+    "eslint-plugin-react": "^7.32.2",
+    "react-scripts": "5.0.1",
+    "jest": "^29.5.0"
+  },
+  "keywords": [],
+  "author": "Your Name",
+  "license": "MIT"
+}
